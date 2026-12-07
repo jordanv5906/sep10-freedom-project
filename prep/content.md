@@ -28,5 +28,8 @@ On my own prior knowledge technology is used to see damaged cells by producing a
   * [image text](image URL)
 
 ## Part B: possible future technology
-* Idea
-  * Detail
+ * A machine that creates new elements from nothing. 
+ * Something that limits the damage of chemicals on your body
+ * A heater that can make the job of breaking down elements better
+
+When coming up with these ideas I thought of ways it can help society. For a machine that creates elements it can help the world by showing us things we overlooked.When it comes to chemicals we use a lot of it like in shampoo so imagine a world where chemicals don't cause lots of damage to your hair.When it comes to melting things down it takes lots of time so imagine where it takes 20 mins to melt or break elements apart.
