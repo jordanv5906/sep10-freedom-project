@@ -13,13 +13,15 @@ Some skills that I’ve learned from working on this blog are **time management*
 
 #### Time management
 
-When 
+When learning how to use time management I used a schedule or tried to remember what to do thought the day.I would also try to fit things at a specific time like how I would try to add the game club at 2:30pm and since the club ends at 3pm it gave me enough time to go home and help cook for my family.
 
 #### Organzation
 
+When learning how to use this skill I tried to keep my school bag organized by putting papers of for example English class in its own folder and putting my laptop in its own place in my bag.This skill will help me later by help me keep on schedule.
 
 #### Communication
 
+The way I had to learn this skill was by people around me helping boost my confidence in talking more around people and I tried to communicate more to people I do not know through clubs or other things.
 
 ## Next steps
 
