@@ -6,6 +6,7 @@ Let me be honest I was always someone who wanted to help out someone I just didn
 
 ## Process
 
+I am currently trying to use this project to show how people could die or get sick if we don't improve this type of technology of cell damage. 
 
 ## Skills
 
