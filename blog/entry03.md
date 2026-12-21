@@ -26,8 +26,7 @@ The way I had to learn this skill was by people around me helping boost my confi
 
 ## Next steps
 
-
----
+My next steps are to get good grades and to join more programs to introduce me more to the field of chemistry and to get more better at every skill I have.
 
 
 ## Why ?
